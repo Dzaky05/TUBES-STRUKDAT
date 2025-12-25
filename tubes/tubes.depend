@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1766658699 source:d:\tp dzaky code blocks\tubes\tubes\tubes.cpp
+	"tubes.h"
+
+1766657943 d:\tp dzaky code blocks\tubes\tubes\tubes.h
+	<iostream>
+
+1766658383 source:d:\tp dzaky code blocks\tubes\tubes\main.cpp
+	"tubes.h"
+
